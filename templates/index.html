@@ -1,1 +1,35 @@
-<h1>Welcome to the home page</h1>
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ScoreSense | Student Performance Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="{{ url_for('index') }}">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span>ScoreSense</span>
+            </a>
+        </header>
+
+        <main class="hero">
+            <section>
+                <p class="eyebrow">Student performance insights</p>
+                <h1>A clearer view of academic potential.</h1>
+                <p class="hero-copy">Use student background, reading, and writing scores to generate a data-informed estimate of maths performance.</p>
+                <a class="button" href="{{ url_for('predict_datapoint') }}">Start a prediction <span aria-hidden="true">&rarr;</span></a>
+            </section>
+
+            <aside class="hero-card" aria-label="Prediction preview">
+                <p class="metric-label">Prediction confidence</p>
+                <p class="metric">78%</p>
+                <div class="progress-track" aria-hidden="true"><div class="progress-value"></div></div>
+                <p class="metric-note">Built from the academic indicators you provide.</p>
+            </aside>
+        </main>
+    </div>
+</body>
+</html>

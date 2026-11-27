@@ -1,0 +1,30 @@
+# Source-control and local environments
+.git/
+.gitignore
+.env
+venv/
+.venv/
+env/
+ENV/
+
+# Python and test artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local-only generated files
+logs/
+catboost_info/
+notebook/
+*.ipynb
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Keep artifacts/ in the build context: model.pkl and preprocessor.pkl are
+# required at runtime for predictions.
