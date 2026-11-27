@@ -2,6 +2,8 @@
 
 ScoreSense is an end-to-end machine-learning web application that estimates a student's mathematics score from demographic, academic, and preparation-related inputs. It combines a reproducible scikit-learn preprocessing pipeline with a Flask interface for real-time predictions.
 
+**Live demo:** [student-performance-predictor-4nv3.onrender.com](https://student-performance-predictor-4nv3.onrender.com)
+
 ## Highlights
 
 - End-to-end data ingestion, preprocessing, training, and prediction workflow
@@ -114,6 +116,8 @@ The `.dockerignore` intentionally keeps `artifacts/` in the build context becaus
 4. Deploy the service. The container runs `application:application` through Gunicorn and binds to Render's `PORT` value.
 
 No additional start command is required because it is defined in the `Dockerfile`.
+
+**Live deployment:** [https://student-performance-predictor-4nv3.onrender.com](https://student-performance-predictor-4nv3.onrender.com)
 
 ## Tech stack
 
